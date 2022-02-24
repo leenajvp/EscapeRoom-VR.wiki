@@ -20,7 +20,11 @@ Annotated:
 ![deatsils layout](https://user-images.githubusercontent.com/58009594/152189411-695eb416-971c-43b6-adad-a76c2249ed44.jpeg)
 
 
-Prototyping of the large rotating Puzzle in room 2
+Prototyping of the large rotating Puzzle in ro
+
+https://user-images.githubusercontent.com/58009594/155604694-e1fa3535-bbdc-455d-a488-fbd03b993b69.mp4
+
+om 2
 
 
 
