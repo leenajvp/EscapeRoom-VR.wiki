@@ -20,10 +20,17 @@ Annotated:
 ![deatsils layout](https://user-images.githubusercontent.com/58009594/152189411-695eb416-971c-43b6-adad-a76c2249ed44.jpeg)
 
 
-Prototyping of the large rotating Puzzle in room 2 
+Prototyping of the large rotating Puzzle in room 2: 
 
 
 
-https://user-images.githubusercontent.com/58009594/156894076-5ec9b426-f3e1-4f61-bbe6-2dc60e4729fe.mp4
+https://user-images.githubusercontent.com/58009594/156894656-2bfbd585-2662-446a-a41b-1c7a0435f6b8.mp4
+
+Multiple handles were added to support the fixed teleportation point locomotion. The player won't be able to move the bottom ring, requiring them to detect one hieroglyph that is repeated on each level of the puzzle.
+
+![image](https://user-images.githubusercontent.com/58009594/156894664-9c080804-f13d-4d73-80a5-dbb6647b1e39.png)
+
+
+
 
 
