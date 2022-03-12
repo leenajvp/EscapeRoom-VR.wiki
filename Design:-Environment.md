@@ -20,7 +20,7 @@ Annotated:
 ![deatsils layout](https://user-images.githubusercontent.com/58009594/152189411-695eb416-971c-43b6-adad-a76c2249ed44.jpeg)
 
 
-Prototyping of the large rotating Puzzle in room 2: 
+Prototyping video of the large rotating Puzzle in room 2: 
 
 
 
@@ -31,6 +31,14 @@ Multiple handles were added to support the fixed teleportation point locomotion.
 ![image](https://user-images.githubusercontent.com/58009594/156894664-9c080804-f13d-4d73-80a5-dbb6647b1e39.png)
 
 
+Prototyping video the altar puzzle:
 
+
+
+https://user-images.githubusercontent.com/58009594/158016039-1c2aa258-a1d1-48d3-b6a3-dc2ebb1110cd.mp4
+
+
+
+![image](https://user-images.githubusercontent.com/58009594/158016110-6372d30c-8e51-4256-b663-37aa5de594a1.png)
 
 
