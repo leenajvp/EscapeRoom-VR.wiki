@@ -2,7 +2,7 @@ Welcome to the VR-Escape Room wiki!
 
 You can read information about our development progress on these pages.
 
-### [Design: Environment](https://github.com/leenajvp/EscapeRoom-VR/wiki/Design:-UI)
+### [Design: UI](https://github.com/leenajvp/EscapeRoom-VR/wiki/Design:-UI)
 Design of the UI by [LeenaJvp](https://github.com/leenajvp).
 ### [Design: Environment](https://github.com/leenajvp/VR-EscapeRoom/wiki/Design:-Environment)
 Concept art by [LeenaJvp](https://github.com/leenajvp).
