@@ -19,6 +19,11 @@ Annotated:
 
 ![deatsils layout](https://user-images.githubusercontent.com/58009594/152189411-695eb416-971c-43b6-adad-a76c2249ed44.jpeg)
 
+## Interaction and placement design map:
+
+
+![map](https://user-images.githubusercontent.com/58009594/160843890-26c3cb70-4fd0-471d-ab4e-bb85dfc28573.jpg)
+
 
 Prototyping video of the large rotating Puzzle in room 2: 
 
